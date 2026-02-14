@@ -1,0 +1,117 @@
+*{
+    padding: 0%;
+    margin: 0;
+}
+body{
+    font-family: "Google Sans", sans-serif;
+    margin: 50px;
+    background-color: rgb(42, 39, 41);
+    color: rgb(255, 255, 255);
+}
+.myinfo{
+    height: 200px;
+    width: 600px;
+    background-color: rgb(138, 136, 121);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+}
+.myinfo__name{
+    font-size: 60px;
+}
+.myinfo__role{
+    font-size: 40px;
+}
+.myinfo,.aboutme,.myintrest,.myproject,.mycontact{
+    margin: 20px;
+}
+.myintrest{
+    height: 200px;
+    width: 300px;
+    background-color: rgb(120, 111, 111);
+    color: rgb(255, 255, 255);
+    list-style: none;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+ul{
+    list-style: none;
+    font-size: 20px;
+}
+.myintrest__head{
+    font-size: 40px;
+    color: rgb(220, 255, 185);
+}
+.aboutme__head{
+    font-size: 30px;
+}
+.myproject{
+    background-color: rgb(123, 133, 133);
+    color: rgb(255, 255, 255);
+    height:200px;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    vertical-align: top;
+}
+.mycontact{
+    background-color: rgba(255, 255, 255, 0.811);
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 20px;
+}
+.myproject__head{
+    font-size: 40px;
+    color: rgb(206, 241, 170);
+}
+.myinfo__button{
+    background-color: rgb(93, 97, 96);
+    color: rgb(255, 255, 255);
+    border: solid rgb(0, 0, 0) 2px;
+    margin-top: 50px;
+    padding: 10px;
+    font-size: x-large;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.myproject__one{
+    font-size: 25px;
+    padding: 5px;
+}
+.myproject__two{
+    font-size: 25px;
+    padding: 5px;
+}
+li{
+    padding: 5px;
+}
+.inputs{
+    background-color: rgb(97, 98, 94);
+    color: black;
+    height: 140px;
+    width: 300px;
+    padding: 10px;
+    margin: 20px;
+    border-radius:10px ;
+}
+select{
+    margin: 10px;
+}
+input{
+    margin: 5px;
+    border-radius: 4px;
+    border: 0cap;
+}
+.my-contact{
+    height: 100px;
+    width: 250px;
+    background-color: rgb(109, 108, 106);
+    border-radius: 8px;
+    margin: 20px;
+    padding: 10px;
+}
